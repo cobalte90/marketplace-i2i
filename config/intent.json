@@ -1,0 +1,75 @@
+{
+  "history_weight": 0.15,
+  "return_weight": 0.18,
+  "temperature": 1.15,
+  "models": {
+    "pool": [
+      [
+        "cleanbase-3.npz",
+        "5294f2d5de464017381ea9c38a8fe8ca842826a00ca2c98d767ca567e7046eb6"
+      ],
+      [
+        "cleanbase-6.npz",
+        "6c54c07aaafc3fc17f940eb2aadaf839c18b4f766412fbce88e456703a0b02af"
+      ],
+      [
+        "cleanbase-9.npz",
+        "a187b32e0e82707be13dfef3650e6fa60bbb908a46d4ee9beabe19cb9eb90d42"
+      ],
+      [
+        "cleanbase-12.npz",
+        "b4e2ef595f3ff28a5968a8e810ff7ba1f141c02f66f29c98052cffac15d6bce5"
+      ],
+      [
+        "cleanres-3.npz",
+        "cf0cd3452442c0e078536834e2d27358002eeec7a693ad91a3658bcc9667a568"
+      ],
+      [
+        "cleanres-6.npz",
+        "419df49893622e1b129f78e36de601aed17b0f3b9539068aa78c3d5f8b21c099"
+      ],
+      [
+        "cleanres-9.npz",
+        "212b6e84234cd63c5642dd0f30f60d003de5fa775cb94b4860ae0198af315bda"
+      ],
+      [
+        "cleanres-12.npz",
+        "815749b57eee6259c05e04c03b9bdc28c8aad7ce66ba90b048b6b08b9f2bfb7c"
+      ]
+    ],
+    "repeat": [
+      [
+        "ret-2.npz",
+        "aaf88a04fde339dd6ddee13d4db6f3bca43d9ea74c0a27eaffac9392146f3209"
+      ],
+      [
+        "ret-5.npz",
+        "d553b35e10d261265b56fb6fd1306670ecdfd228d87e7f8561c8f15c3d10c627"
+      ],
+      [
+        "ret-8.npz",
+        "70e05c9255b9bc4984a8fe17bc0140f8e0b0266b846bb432119328750b739c3e"
+      ],
+      [
+        "ret-11.npz",
+        "044b025487d7c0f18731b80778cfbc0426fff0a6471ee1603bd59bb09fddb9ac"
+      ],
+      [
+        "rf-2.npz",
+        "a43d8ff5261c30077e7dbb596f960c503a1853d08d8f69fb4b2cc6b008bee0bd"
+      ],
+      [
+        "rf-5.npz",
+        "d9b4aa4a8e1528ac36618123e9b354f7b95ebe46e4b35a0fbe95ff510ab54b19"
+      ],
+      [
+        "rf-8.npz",
+        "f817f4b30acdb8f576d09502b714977908e61d4094243741e725169d95d8c2a4"
+      ],
+      [
+        "rf-11.npz",
+        "24c3af43558a688fa4ce31b996e1a9394eb14fa2cac48794ae3a7cba3b4737a0"
+      ]
+    ]
+  }
+}

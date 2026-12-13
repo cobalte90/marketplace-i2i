@@ -1,0 +1,94 @@
+{
+  "selected": {
+    "model": "catboost_population",
+    "trees": 320,
+    "learned_weight": 0.12,
+    "legacy_weight": 0.2,
+    "bridge_boost": 0.5
+  },
+  "heuristic_weights": {
+    "view_hours": 3.0,
+    "favorite_hours": 24.0,
+    "favorite_boost": 2.2,
+    "own_strength": 5.0,
+    "repeat_strength": 1.6,
+    "graph_strength": 2.1,
+    "popularity_strength": 1.0,
+    "session_strength": 0.0,
+    "location_strength": 0.0
+  },
+  "context_rank": {
+    "chosen": {
+      "family": "trees",
+      "weight": 0.55,
+      "fusion": "calibrated",
+      "development_gain": [
+        0.005222277894592245,
+        0.0054282442918364895
+      ],
+      "objective": 0.0052737694939033065
+    },
+    "features": [
+      "views_7d",
+      "favorites_7d",
+      "contacts_7d",
+      "views_24h",
+      "favorites_24h",
+      "contacts_24h",
+      "views_6h",
+      "item_last_hours",
+      "item_contact_rate",
+      "anchor_location_match",
+      "own_view_count",
+      "own_favorite_count",
+      "own_last_hours",
+      "own_view_hours",
+      "own_favorite_hours",
+      "own_time_since_anchor_hours",
+      "own_priority",
+      "graph_score",
+      "graph_support",
+      "graph_contacts",
+      "raw_popularity",
+      "anchor_gap_hours",
+      "segment_size",
+      "own_segment_items",
+      "retrieval_priority",
+      "bridge",
+      "seen",
+      "prior_rank",
+      "daily_rank",
+      "legacy_rank",
+      "prior_score",
+      "daily_score",
+      "legacy_score",
+      "fusion_score",
+      "fusion_rank",
+      "seen_count",
+      "favorites_count",
+      "views_after_anchor_count",
+      "view_age_gap",
+      "favorite_age_gap",
+      "repeats_gap",
+      "graph_strength_gap",
+      "strongest_prior_seen",
+      "strongest_prior_unseen",
+      "strongest_fusion_seen",
+      "strongest_fusion_unseen",
+      "bridge_count",
+      "view_growth",
+      "contact_growth"
+    ],
+    "post": {
+      "tree_model": "broad_macro",
+      "tree_weight": 0.3,
+      "neural_weight": 0.2,
+      "neural_file": "portable.npz"
+    },
+    "trees": [
+      "tree_logloss",
+      "tree_querysoftmax",
+      "broad_macro"
+    ]
+  }
+}

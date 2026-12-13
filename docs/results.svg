@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="254" viewBox="0 0 1080 254" role="img" aria-labelledby="title description">
+  <title id="title">NDCG@10 до и после добавления персональной модели</title>
+  <desc id="description">На Stepik результат вырос с 0,16166 до 0,18253. На временной валидации результат вырос с 0,22473 до 0,24869. Обе шкалы начинаются с нуля.</desc>
+  <rect x="0" y="0" width="1080" height="254" rx="18" fill="#101d32"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#eaf0fa" font-size="21" font-weight="bold">
+      <text x="36" y="40">NDCG@10</text>
+      <text x="36" y="102">Stepik</text>
+      <text x="568" y="102">Временная валидация</text>
+    </g>
+    <g font-size="18" fill="#c7d4e9">
+      <rect x="454" y="25" width="17" height="17" rx="4" fill="#889ec2"/>
+      <text x="481" y="40">CatBoost + Transformer</text>
+      <rect x="733" y="25" width="17" height="17" rx="4" fill="#50e3c2"/>
+      <text x="760" y="40">С персональной моделью</text>
+    </g>
+    <path d="M36 62 H1044 M540 85 V225" fill="none" stroke="#304261" stroke-width="1.5"/>
+    <g font-size="17" fill="#b3c4dd">
+      <text x="36" y="129">31 038 запросов</text>
+      <text x="568" y="129">39 900 запросов</text>
+    </g>
+    <g fill="#183c42">
+      <rect x="383" y="81" width="121" height="36" rx="10"/>
+      <rect x="915" y="81" width="121" height="36" rx="10"/>
+    </g>
+    <g fill="#72efd2" font-size="21" font-weight="bold" text-anchor="middle">
+      <text x="443.5" y="106">+12,91%</text>
+      <text x="975.5" y="106">+10,66%</text>
+    </g>
+    <!-- Both panels use the same zero baseline and 1400 pixels per unit. -->
+    <g fill="#889ec2">
+      <rect x="36" y="154" width="226.324" height="20" rx="4"/>
+      <rect x="568" y="154" width="314.623" height="20" rx="4"/>
+    </g>
+    <g fill="#50e3c2">
+      <rect x="36" y="194" width="255.542" height="24" rx="4"/>
+      <rect x="568" y="194" width="348.167" height="24" rx="4"/>
+    </g>
+    <g font-size="20" fill="#c7d4e9">
+      <text x="277" y="171">0,16166</text>
+      <text x="898" y="171">0,22473</text>
+    </g>
+    <g font-size="23" font-weight="bold" fill="#72efd2">
+      <text x="306" y="214">0,18253</text>
+      <text x="931" y="214">0,24869</text>
+    </g>
+  </g>
+</svg>
